@@ -1,0 +1,237 @@
+:root {
+  --primary: #0881f9;
+  --bg: #f2f2f2;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: #000000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 1.4rem 7%;
+  background-color: #f2f2f2;
+  border-bottom: 1.5px solid #000000;
+  position: static;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .judul-navbar {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.navbar .judul-navbar span {
+  color: var(--primary);
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 20px;
+}
+
+.search-input {
+  padding: 10px;
+  border: 3px solid #ccc;
+  border-radius: 30px 0 0 30px;
+  outline: none;
+  width: 400px;
+  font-size: 1rem;
+  color: #929292;
+}
+
+.search-input:focus {
+  border-color: #007bff; /* Warna border biru saat fokus */
+}
+
+.search-input:invalid {
+  color: #929292; /* Mengubah warna teks placeholder */
+}
+
+/* Styling untuk placeholder di dalam input */
+.search-input::placeholder {
+  color: #888; /* Warna placeholder abu-abu */
+  text-align: left;
+  padding-left: 10px;
+}
+
+.search-button {
+  padding: 10px 20px;
+  background-color: #657786;
+  color: white;
+  border: none;
+  border-radius: 0 30px 30px 0;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+}
+
+/*Button search saat diklik*/
+.search-button:hover {
+  background-color: #0881f9;
+}
+
+.instruction {
+  background-color: #3498db33;
+  width: 80%;
+  padding: 20px; /* Memberikan ruang di dalam */
+  border-radius: 8px; /* Membuat sudut lebih melengkung */
+  font-size: 16px; /* Ukuran font yang lebih besar untuk keterbacaan */
+  font-style: italic;
+  color: #ff1e00; /* Warna teks */
+  margin-bottom: 10px; /* Memberikan jarak di bawah */
+  margin-top: 10px;
+  text-align: center; /* Menyusun teks di tengah */
+}
+.kal1 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.kal2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.domain-buttons {
+  display: flex; /* Menggunakan grid layout */
+  gap: 20px; /* Memberikan jarak antar item */
+  justify-content: center; /* Menyusun item di tengah setiap kolom */
+  margin-top: 20px; /* Memberikan jarak atas */
+}
+
+.domain-item {
+  font-size: 16px; /* Ukuran font yang lebih besar untuk keterbacaan */
+  font-style: normal;
+  padding: 10px; /* Memberikan padding di dalam setiap kolom */
+  color: black; /* Warna teks putih */
+  font-weight: normal;
+  border-radius: 10px; /* Sudut lebih melengkung */
+  border: 2px solid rgba(0, 0, 0, 0.25); /* Border di pinggir */
+  background-color: #3498db33; /*2 digit belakang = kode opacity 20%*/
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+.content {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+table {
+  margin-top: 10px;
+  width: 80%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px; /* Membuat sudut lebih melengkung */
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.25);
+}
+th,
+td {
+  padding: 15px 10px; /*atas-bawah, kiri-kanan*/
+  text-align: left;
+  /* border: 1px solid #ddd; */
+}
+
+th {
+  font-size: large;
+  font-weight: bold;
+  color: #ffffff;
+  /* border: 1px solid #000000; */
+  padding: 10px;
+  text-align: center;
+  background-color: #3f87cf;
+}
+th.no {
+  border-radius: 10px 0 0 0;
+  width: 5%;
+}
+th.label {
+  border-radius: 0 10px 0 0;
+  width: 15%;
+}
+
+td {
+  font-size: medium;
+  font-weight: 450;
+  color: #000000;
+  border-bottom: 1px solid #ddd;
+  /* padding: 13px 0px; */
+  text-align: center;
+}
+td.tweet {
+  text-align: left;
+  line-height: 20px;
+}
+
+.sarkasme-text,
+.bukan-sarkasme-text {
+  padding: 10px 10px; /* Memberikan padding di dalam label */
+  border-radius: 50px; /* Membuat label menjadi bulat */
+}
+
+.sarkasme-text {
+  background-color: #ff1e004d; /*2 digit belakang = kode opacity 30%*/
+}
+
+.bukan-sarkasme-text {
+  background-color: #3498db4d; /*2 digit belakang = kode opacity 30%*/
+}
+
+.pagination a {
+  display: inline-block;
+  padding: 5px 10px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  margin: 2px;
+  color: black;
+}
+.pagination strong {
+  padding: 5px 10px;
+  border: 1px solid #000;
+  margin: 2px;
+}
+
+/*Media Queris (untuk responsif) */
+
+/* Laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 758px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+/* Mobile Phone */
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+}
